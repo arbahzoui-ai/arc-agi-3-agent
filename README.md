@@ -180,7 +180,7 @@ python examples/marathon_test.py
 
 ##  التواصل
 
-للاستفسارات: your.email@example.com
+للاستفسارات: arbahzoui@gmail.com
 
 ##  الشكر والتقدير
 
